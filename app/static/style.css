@@ -1,0 +1,186 @@
+/* General Layout */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #1f6feb, #1554b3);
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+/* Card Style */
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+input, button {
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1f6feb;
+    box-shadow: 0 0 4px rgba(31,111,235,0.4);
+}
+
+button {
+    background-color: #1f6feb;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #1554b3;
+}
+
+.form-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.secondary {
+    padding: 10px 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    background: #fff;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+.secondary:hover {
+    background: #f1f3f6;
+}
+
+/* Dashboard Table */
+.dashboard h2 {
+    margin-bottom: 16px;
+    color: #1f6feb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 14px 18px;
+    text-align: left;
+}
+
+table th {
+    background-color: #f1f3f6;
+    font-weight: 600;
+    color: #444;
+}
+
+table tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+table tr:hover {
+    background-color: #f0f7ff;
+}
+
+/* Action Buttons */
+.actions {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.actions form {
+    margin: 0;
+    display: inline;
+}
+
+.inline-form {
+    display: inline;
+}
+
+.actions a, .actions button {
+    padding: 8px 14px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.actions a.view {
+    background-color: #1f6feb;
+    color: #fff;
+}
+
+.actions a.edit {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.actions button.delete {
+    background-color: #dc3545;
+    color: #fff;
+    border: none;
+}
+
+.actions a:hover, .actions button:hover {
+    opacity: 0.85;
+}
+
+/* Profile Card */
+.profile-card {
+    background: #fff;
+    width: 420px;
+    margin: 30px auto;
+    padding: 32px 24px;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+

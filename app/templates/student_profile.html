@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>Student Portal</header>
+    <div class="container">
+        <section class="profile-card">
+            <h2>{{ student.name }}</h2>
+            <p><strong>Age:</strong> {{ student.age }}</p>
+            <p><strong>Course:</strong> {{ student.course }}</p>
+            <p><strong>ID:</strong> {{ student.id }}</p>
+
+            <div class="actions">
+                <a href="/students/{{ student.id }}/edit" class="edit">Edit</a>
+                <form action="/students/{{ student.id }}/delete" method="post" class="inline-form">
+                    <button type="submit" class="delete">Delete</button>
+                </form>
+                <a href="/" class="view">Back to Dashboard</a>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
